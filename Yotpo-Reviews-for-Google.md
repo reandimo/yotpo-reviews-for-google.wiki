@@ -9,8 +9,7 @@ Outline
 -------
 
 * [Requirements](#requirements)
-* [Installation](#installation)  
-* [Usage](#usage) 
+* [Installation](#installation)   
 * [How Would Look on Google?](#how-would-look-on-google)  
 * [License](#license) 
 * [Question? Issues?](#questions-issues) 
