@@ -10,6 +10,7 @@ Outline
 
 * [Requirements](#requirements)
 * [Installation](#installation)   
+* [Why Bother](#why-bother) 
 * [How Would Look on Google?](#how-would-look-on-google)  
 * [License](#license) 
 * [Question? Issues?](#questions-issues) 
